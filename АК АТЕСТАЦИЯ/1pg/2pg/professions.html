@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrueWork — Профессии</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Профессии</h1>
+            <p>Выбери будущую профессию опираясь на свои знания и интересы.</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="professions-grid">
+                
+
+                <div class="card" tabindex="0">
+                    <div class="card-front">
+                        <img src="C:\Users\p.g.denisov\Desktop\АК АТЕСТАЦИЯ\1pg\2pg\imgs\dots2.png" alt="AI-инженер">
+                        <span>AI-инженер</span>
+                    </div>
+                    <div class="card-back">
+                        <h3>AI-инженер</h3>
+                        <p>Обучает нейросети для бизнеса.</p>
+                        <p><strong>Знать:</strong> Python, математику.</p>
+                        <p><strong>Факт:</strong> ИИ уже пишет код лучше новичков.</p>
+                    </div>
+                </div>
+
+
+                <div class="card" tabindex="0">
+                    <div class="card-front">
+                        <img src="C:\Users\p.g.denisov\Desktop\АК АТЕСТАЦИЯ\1pg\2pg\imgs\lock.png" alt="Кибербезопасность">
+                        <span>Кибербезопасность</span>
+                    </div>
+                    <div class="card-back">
+                        <h3>Кибербезопасность</h3>
+                        <p>Защищает данные от хакеров.</p>
+                        <p><strong>Знать:</strong> Сети, криптографию.</p>
+                        <p><strong>Факт:</strong> Дефицит кадров вырос на 300%.</p>
+                    </div>
+                </div>
+
+
+                <div class="card" tabindex="0">
+                    <div class="card-front">
+                        <img src="C:\Users\p.g.denisov\Desktop\АК АТЕСТАЦИЯ\1pg\2pg\imgs\drone.png" alt="Робототехник">
+                        <span>Робототехник</span>
+                    </div>
+                    <div class="card-back">
+                        <h3>Робототехник</h3>
+                        <p>Создает и программирует роботов.</p>
+                        <p><strong>Знать:</strong> С++, электронику.</p>
+                        <p><strong>Факт:</strong> Роботы оперируют точнее людей.</p>
+                    </div>
+                </div>
+
+
+                <div class="card" tabindex="0">
+                    <div class="card-front">
+                        <img src="C:\Users\p.g.denisov\Desktop\АК АТЕСТАЦИЯ\1pg\2pg\imgs\net.png" alt="Аналитик данных">
+                        <span>Аналитик данных</span>
+                    </div>
+                    <div class="card-back">
+                        <h3>Аналитик данных</h3>
+                        <p>Ищет закономерности в данных.</p>
+                        <p><strong>Знать:</strong> SQL, статистику.</p>
+                        <p><strong>Факт:</strong> 90% данных создано за 2 года.</p>
+                    </div>
+                </div>
+
+
+                <div class="card" tabindex="0">
+                    <div class="card-front">
+                        <img src="C:\Users\p.g.denisov\Desktop\АК АТЕСТАЦИЯ\1pg\2pg\imgs\scales.png" alt="Цифровая этика">
+                        <span>Цифровая этика</span>
+                    </div>
+                    <div class="card-back">
+                        <h3>Цифровая этика</h3>
+                        <p>Следит за безопасностью ИИ.</p>
+                        <p><strong>Знать:</strong> Право, ИИ.</p>
+                        <p><strong>Факт:</strong> ИИ уже ошибался в кредитах.</p>
+                    </div>
+                </div>
+
+
+                <div class="card" tabindex="0">
+                    <div class="card-front">
+                        <img src="C:\Users\p.g.denisov\Desktop\АК АТЕСТАЦИЯ\1pg\2pg\imgs\brain.png" alt="Нейроинтерфейсы">
+                        <span>Нейроинтерфейсы</span>
+                    </div>
+                    <div class="card-back">
+                        <h3>Нейроинтерфейсы</h3>
+                        <p>Связывает мозг с компьютером.</p>
+                        <p><strong>Знать:</strong> Нейробиологию.</p>
+                        <p><strong>Факт:</strong> Протезы уже чувствуют прикосновения.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <div class="logo">TrueWork</div>
+                <p>честно о профессиях</p>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="C:\Users\p.g.denisov\Desktop\АК АТЕСТАЦИЯ\1pg\index.html">главная</a>
+                <a href="C:\Users\p.g.denisov\Desktop\АК АТЕСТАЦИЯ\1pg\test\test.html">тест</a>
+                <a href="C:\Users\p.g.denisov\Desktop\АК АТЕСТАЦИЯ\1pg\2pg\professions.html">профессии</a>
+                <a href="C:\Users\p.g.denisov\Desktop\АК АТЕСТАЦИЯ\1pg\3pg\index.html">призраки</a>
+            </nav>
+
+            <div class="footer-info">
+                <p>Проект студентов Академии «Калашников»</p>
+                <p>• IT-направление</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const cards = document.querySelectorAll('.card');
+
+        cards.forEach(card => {
+            card.addEventListener('click', () => {
+                card.classList.toggle('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
